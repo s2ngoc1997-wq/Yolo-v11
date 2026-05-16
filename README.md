@@ -23,7 +23,8 @@ from ultralytics import YOLO
 # Khởi tạo model YOLOv11 (sử dụng bản nano 'n' cho nhanh hoặc 's' cho chính xác hơn)
 model = YOLO('yolo11n.pt')
 
-# Train model
+# Chạy dữ liệu
+
 results = model.train(
     data='/content/datasets/data/data.yaml',
     epochs=100,
